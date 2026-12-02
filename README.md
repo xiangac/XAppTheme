@@ -26,7 +26,29 @@
 
 ### 1.1 依赖
 
-Xcode → 本地 SPM：`XAppTheme/`（`platforms: iOS 18+`，依赖 [SwiftSVGAPlayer](https://github.com/muskspace0806-prog/ZWB_SwiftSVGAPlayer)）。
+`platforms: iOS 18+`，依赖 [SwiftSVGAPlayer](https://github.com/muskspace0806-prog/ZWB_SwiftSVGAPlayer)。
+
+**远程 SPM（推荐）**
+
+Xcode → Package Dependencies → Add Package：
+
+```text
+https://github.com/xiangac/XAppTheme.git
+```
+
+版本可选 `Up to Next Major` from `1.0.0`，或在 `Package.swift` 中：
+
+```swift
+.package(url: "https://github.com/xiangac/XAppTheme.git", from: "1.0.1")
+```
+
+**本地 SPM**
+
+Xcode → Add Local：指向本仓库目录；或：
+
+```swift
+.package(path: "../XAppTheme")
+```
 
 ```swift
 import XAppTheme
