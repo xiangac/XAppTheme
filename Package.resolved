@@ -1,0 +1,42 @@
+{
+  "originHash" : "1667ed91c80680c8590889945c63b09bf01492b3036397de05647292d38d3984",
+  "pins" : [
+    {
+      "identity" : "kingfisher",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/onevcat/Kingfisher.git",
+      "state" : {
+        "revision" : "be0d257b9bd47a4e6e1265fc8c237411825f107a",
+        "version" : "8.12.0"
+      }
+    },
+    {
+      "identity" : "kingfisherwebp",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/yeatse/KingfisherWebP.git",
+      "state" : {
+        "revision" : "6939874df4417cc37a05893ac2f27332e6668460",
+        "version" : "1.7.3"
+      }
+    },
+    {
+      "identity" : "libwebp-xcode",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SDWebImage/libwebp-Xcode.git",
+      "state" : {
+        "revision" : "2b5256c29ff4e20f2a0d5ee863b62b1a22144434",
+        "version" : "1.6.0"
+      }
+    },
+    {
+      "identity" : "zwb_swiftsvgaplayer",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/muskspace0806-prog/ZWB_SwiftSVGAPlayer.git",
+      "state" : {
+        "revision" : "a091e823792d4e6ca925bda043871a37ca639f81",
+        "version" : "1.0.14"
+      }
+    }
+  ],
+  "version" : 3
+}
